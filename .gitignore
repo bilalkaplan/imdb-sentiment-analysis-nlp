@@ -1,0 +1,19 @@
+# Large raw dataset (download from Kaggle into data/IMDB Dataset.csv)
+data/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
